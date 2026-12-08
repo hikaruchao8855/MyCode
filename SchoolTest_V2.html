@@ -147,7 +147,7 @@
 <div id="app"></div>
 
 <script>
-/* ================= 單字資料：來源＝主人原稿（L1～L6＋核13～核15、核16、核17～19），釋義與標點照原稿 =================
+/* ================= 單字資料：來源＝主人原稿（L1～L9、R3＋核13～核15、核16、核17～19），釋義與標點照原稿 =================
    寫死版：單字就住在這個檔案裡，程式沒有新增／修改／刪除單字的介面。
    要加字照下面的格式貼上就好（w＝英文、z＝中文、lv＝分級編號）。 */
 const WORDS = [
@@ -585,12 +585,130 @@ const WORDS = [
   {w:"fighter", z:"戰士", lv:11},
   {w:"brick", z:"磚頭", lv:11},
   {w:"spaghetti", z:"細條義大利麵", lv:11},
-  {w:"steam", z:"水蒸氣", lv:11}
+  {w:"steam", z:"水蒸氣", lv:11},
+
+  /* L7（30 字） */
+  {w:"theory", z:"學說；理論", lv:12},
+  {w:"psychology", z:"心理學", lv:12},
+  {w:"demonstrate", z:"表達", lv:12},
+  {w:"interpret", z:"理解；詮釋", lv:12},
+  {w:"stiff", z:"僵硬的", lv:12},
+  {w:"scratch", z:"搔；抓", lv:12},
+  {w:"exhibit", z:"表現；表露", lv:12},
+  {w:"gesture", z:"手勢；姿勢", lv:12},
+  {w:"moreover", z:"此外", lv:12},
+  {w:"conscious", z:"意識到；注意到", lv:12},
+  {w:"observe", z:"觀察", lv:12},
+  {w:"reverse", z:"相反的情況或事物", lv:12},
+  {w:"significant", z:"重要的；顯著的", lv:12},
+  {w:"circumstance", z:"條件；狀況", lv:12},
+  {w:"initially", z:"起初", lv:12},
+  {w:"glance", z:"匆匆一瞥", lv:12},
+  {w:"automatically", z:"自動地", lv:12},
+  {w:"track", z:"追蹤", lv:12},
+  {w:"adore", z:"愛慕；熱愛", lv:12},
+  {w:"affection", z:"喜愛", lv:12},
+  {w:"interact", z:"互動；交流", lv:12},
+  {w:"meaningful", z:"有意義的；重要的", lv:12},
+  {w:"fellow", z:"同伴的；同事的", lv:12},
+  {w:"account for", z:"（數量上）佔……", lv:12},
+  {w:"as well", z:"此外；也", lv:12},
+  {w:"in the case of", z:"關於；在…的情況下", lv:12},
+  {w:"under the circumstances", z:"在這種情況下", lv:12},
+  {w:"follow suit", z:"照著做", lv:12},
+  {w:"aside from", z:"除了…之外", lv:12},
+  {w:"best of all", z:"最棒地", lv:12},
+
+  /* L8（26 字） */
+  {w:"abuse", z:"虐待", lv:13},
+  {w:"highlight", z:"最精彩的部分", lv:13},
+  {w:"economy", z:"經濟", lv:13},
+  {w:"demand", z:"需求；要求", lv:13},
+  {w:"illegally", z:"非法地", lv:13},
+  {w:"lure", z:"引誘", lv:13},
+  {w:"herd", z:"獸群", lv:13},
+  {w:"brutal", z:"殘暴的", lv:13},
+  {w:"operator", z:"經營者", lv:13},
+  {w:"mercilessly", z:"冷酷無情的；殘忍的", lv:13},
+  {w:"strike", z:"打；擊", lv:13},
+  {w:"commit", z:"做出（錯事）；犯（罪）", lv:13},
+  {w:"obedient", z:"服從的；順從的", lv:13},
+  {w:"tame", z:"馴服", lv:13},
+  {w:"vulnerable", z:"脆弱的；容易受傷害的", lv:13},
+  {w:"permanent", z:"永久的", lv:13},
+  {w:"adequate", z:"充足的；足夠的", lv:13},
+  {w:"exhaustion", z:"筋疲力盡", lv:13},
+  {w:"complex", z:"複雜的", lv:13},
+  {w:"intelligent", z:"聰明的；有才智的", lv:13},
+  {w:"lead to", z:"導致；造成", lv:13},
+  {w:"what’s more", z:"此外", lv:13},
+  {w:"worse still", z:"更糟的是", lv:13},
+  {w:"deal with", z:"解決；處理", lv:13},
+  {w:"take pleasure in", z:"以…為樂；喜歡做…", lv:13},
+  {w:"go about", z:"做…；忙於…", lv:13},
+
+  /* L9（29 字） */
+  {w:"pilgrimage", z:"朝聖之旅", lv:14},
+  {w:"unify", z:"使…成為一體；凝聚", lv:14},
+  {w:"exaggeration", z:"誇張；誇大", lv:14},
+  {w:"undoubtedly", z:"無疑地", lv:14},
+  {w:"exact", z:"精確的", lv:14},
+  {w:"authorities", z:"當局；掌權者", lv:14},
+  {w:"cast", z:"擲；拋", lv:14},
+  {w:"devotion", z:"虔誠", lv:14},
+  {w:"throng", z:"聚集的人群；一大群人", lv:14},
+  {w:"explosive", z:"震耳欲聾的", lv:14},
+  {w:"pierce", z:"穿過（光線、聲音等）", lv:14},
+  {w:"emerge", z:"出現", lv:14},
+  {w:"blessing", z:"神的祝福", lv:14},
+  {w:"kneel", z:"跪", lv:14},
+  {w:"pavement", z:"（鋪過的）路面", lv:14},
+  {w:"hospitality", z:"好客", lv:14},
+  {w:"enthusiastically", z:"熱情地", lv:14},
+  {w:"facilities", z:"設施", lv:14},
+  {w:"accommodations", z:"住宿", lv:14},
+  {w:"religious", z:"宗教的", lv:14},
+  {w:"humanity", z:"人道；仁慈", lv:14},
+  {w:"ritual", z:"宗教儀式", lv:14},
+  {w:"designate", z:"指定；認定", lv:14},
+  {w:"heritage", z:"（一個國家或社會形成的）遺產", lv:14},
+  {w:"set out", z:"出發", lv:14},
+  {w:"send…off", z:"送行", lv:14},
+  {w:"in the meantime", z:"期間；同時", lv:14},
+  {w:"all manner of", z:"各式各樣的", lv:14},
+  {w:"be looking to…", z:"試圖…", lv:14},
+
+  /* R3（23 字） */
+  {w:"fashion", z:"時尚", lv:15},
+  {w:"decade", z:"十年", lv:15},
+  {w:"affordable", z:"負擔得起的", lv:15},
+  {w:"dominate", z:"支配", lv:15},
+  {w:"trend", z:"趨勢", lv:15},
+  {w:"access", z:"途徑", lv:15},
+  {w:"stylish", z:"時髦的", lv:15},
+  {w:"devastating", z:"令人震驚的", lv:15},
+  {w:"manufacture", z:"製造", lv:15},
+  {w:"regulation", z:"規定；管制", lv:15},
+  {w:"exploit", z:"剝削", lv:15},
+  {w:"minimal", z:"極少的", lv:15},
+  {w:"toxic", z:"有毒的", lv:15},
+  {w:"dye", z:"給…染色", lv:15},
+  {w:"responsible", z:"負責任的", lv:15},
+  {w:"discard", z:"丟棄", lv:15},
+  {w:"situation", z:"情況", lv:15},
+  {w:"sustainably", z:"不破壞生態平衡地；永續地", lv:15},
+  {w:"wage", z:"工資", lv:15},
+  {w:"make one’s way to", z:"前往", lv:15},
+  {w:"at the drop of a hat", z:"毫不猶豫地", lv:15},
+  {w:"have one’s root in", z:"根源在於", lv:15},
+  {w:"so as to", z:"為了…", lv:15}
 ];
 const TOTAL = WORDS.length;
-/* 分級：編號 → 顯示名稱（L1～L6 是課本清單，核13～核15、核16、核17～19 是另一份，接在後面） */
-const LEVELS = [1,2,3,4,5,6,7,8,9,10,11];
+/* 分級：編號 → 顯示名稱（L1～L9、R3 是課本清單，核13～核15、核16、核17～19 是另一份，排在後面）
+   編號 12～15 是 2026-12-08 補進來的 L7、L8、L9、R3；資料接在 WORDS 最後面，舊索引不動 */
+const LEVELS = [1,2,3,4,5,6,12,13,14,15,7,8,9,10,11];
 const LVNAME = {1:"L1",2:"L2",3:"L3",4:"L4",5:"L5",6:"L6",
+                12:"L7",13:"L8",14:"L9",15:"R3",
                 7:"核13",8:"核14",9:"核15",10:"核16",11:"核17~19"};
 const LSKEY  = "vocab_high_en_v5";
 const LSOLD4 = "vocab_high_en_v4";   /* 209 字：L1～L4＋核13～核15 */
@@ -603,6 +721,7 @@ const OLDCNT   = 171;   /* v2／v3 字數 */
 const OLDHEAD  = 79;    /* v2／v3 前 79 字＝L1～L3，位置與新版相同 */
 const OLDSHIFT = 117;   /* v2／v3 的核13 之後 → 再多 L4（38）＋L5（37）＋L6（42） */
 const NEWLVS   = [4,5,6,10,11];   /* 這一版新增的分級：接手舊進度時自動打開 */
+const NEWLVS2  = [12,13,14,15];  /* 2026-12-08 補的 L7、L8、L9、R3：舊進度接手時也一起打開 */
 /* ================= 設定與進度 ================= */
 const DEFSET = {sfx:true, auto:true, vib:true, range:LEVELS.slice()};
 const DEF = {learned:[], wrong:[], q:0, right:0, last:0, set:{}};
@@ -647,6 +766,13 @@ function convRange(r, map){
   }
   if(!out.length) return LEVELS.slice();     /* 舊紀錄的範圍對不上 → 全部打開 */
   for(let k=0;k<NEWLVS.length;k++) if(out.indexOf(NEWLVS[k])<0) out.push(NEWLVS[k]);
+  for(let k=0;k<NEWLVS2.length;k++) if(out.indexOf(NEWLVS2[k])<0) out.push(NEWLVS2[k]);
+  return out;
+}
+/* 已經在用 v5 的人：資料只是往後接，索引照舊，只把新分級補進範圍 */
+function addNewLvs(r){
+  const out = Array.isArray(r) ? r.slice() : [];
+  for(let k=0;k<NEWLVS2.length;k++) if(out.indexOf(NEWLVS2[k])<0) out.push(NEWLVS2[k]);
   return out;
 }
 function load(){
@@ -654,11 +780,12 @@ function load(){
     const raw = localStorage.getItem(LSKEY);
     if(raw){
       const o = JSON.parse(raw);
+      const set = fixSet(o.set);
       return {
         learned: Array.isArray(o.learned)?o.learned:[],
         wrong:   Array.isArray(o.wrong)?o.wrong:[],
         q: o.q||0, right: o.right||0, last: o.last||0,
-        set: fixSet(o.set)
+        set: Object.assign(set, {range: addNewLvs(set.range)})
       };
     }
   }catch(e){}
